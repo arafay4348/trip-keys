@@ -4,8 +4,9 @@
 .env.*
 !.env.example
 node_modules
-car_rental_react/node_modules
-car_rental_react/dist
+# API image does not need mobile / SPA source — smaller, faster Railway builds
+car_rental_app
+car_rental_react
 vendor
 storage/logs/*
 storage/framework/cache/*
